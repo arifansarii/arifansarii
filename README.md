@@ -21,7 +21,17 @@ I'm a Computer Science & Engineering student specializing in **Artificial Intell
 - Passionate about AI Automation and practical problem-solving.
 - Building applications that combine software development and intelligent technologies.
 - Always exploring new tools and technologies.
+---
 
+## 🎓 Education
+
+**Bachelor of Engineering (B.E.) – Computer Science & Engineering (AI & ML)**
+
+Lokmanya Tilak College of Engineering (LTCE), Navi Mumbai
+
+**B.E. Completion Year:** 2027
+
+---
 ## ⚙️ Tech Stack
 
 **Languages**
