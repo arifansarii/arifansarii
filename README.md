@@ -1,16 +1,73 @@
-## Hi there 👋
 
-<!--
-**arifansarii/arifansarii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# ARIF ANSARI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### AI & ML Student | Python Developer
+
+Building intelligent solutions through code.
+
+[![GitHub](https://img.shields.io/badge/GitHub-arifansarii-181717?style=flat&logo=github)](https://github.com/arifansarii)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Science & Engineering student specializing in **Artificial Intelligence and Machine Learning**.
+
+- Interested in AI, Machine Learning and Computer Vision.
+- Passionate about AI Automation and practical problem-solving.
+- Building applications that combine software development and intelligent technologies.
+- Always exploring new tools and technologies.
+
+## ⚙️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Frameworks & Technologies**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat)
+
+**Database & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
+## 🚀 Featured Projects
+
+### 01. SignSense
+Real-time American Sign Language (ASL) to Text Translator using Deep Learning and Computer Vision.
+
+**Technologies:** Python, TensorFlow, OpenCV, MediaPipe
+
+### 02. GestureX
+A webcam-based hand gesture recognition system that enables hands-free computer control.
+
+**Technologies:** Python, OpenCV, MediaPipe, FastAPI, React, MySQL
+
+## 🎯 Current Focus
+
+- Strengthening Data Structures & Algorithms
+- Exploring AI & Machine Learning
+- Building practical AI-powered applications
+- Improving software development skills
+
+---
+
+<div align="center">
+
+**Always Learning. Always Building.**
+
+</div>
