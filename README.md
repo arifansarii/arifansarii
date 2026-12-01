@@ -3,7 +3,7 @@
 
 # ARIF ANSARI
 
-### AI & ML Student | Python Developer
+### AI & ML | Python | Computer Vision | Automation
 
 Building intelligent solutions through code.
 
