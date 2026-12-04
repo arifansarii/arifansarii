@@ -80,6 +80,6 @@ A webcam-based hand gesture recognition system that enables hands-free computer 
 
 <div align="center">
 
-**Always Learning. Always Building.**
+**Turning Ideas Into Intelligent Solutions.**
 
 </div>
