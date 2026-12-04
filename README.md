@@ -15,12 +15,12 @@ Building intelligent solutions through code.
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science & Engineering student specializing in **Artificial Intelligence and Machine Learning**.
+I'm a Computer Science & Engineering student specializing in **Artificial Intelligence and Machine Learning**, with a strong interest in Python Development, Computer Vision, and AI-powered applications.
 
-- Interested in AI, Machine Learning and Computer Vision.
-- Passionate about AI Automation and practical problem-solving.
-- Building applications that combine software development and intelligent technologies.
-- Always exploring new tools and technologies.
+- Developing real-world applications using Python and modern technologies.
+- Interested in Artificial Intelligence, Machine Learning, Computer Vision, and AI Automation.
+- Building full-stack applications using FastAPI, React, and MySQL.
+- Passionate about solving practical problems through intelligent technology.
 ---
 
 ## 🎓 Education
@@ -71,10 +71,10 @@ A webcam-based hand gesture recognition system that enables hands-free computer 
 
 ## 🎯 Current Focus
 
-- Strengthening Data Structures & Algorithms
-- Exploring AI & Machine Learning
-- Building practical AI-powered applications
-- Improving software development skills
+- Deepening knowledge of Artificial Intelligence and Machine Learning.
+- Developing practical AI-powered and Computer Vision applications.
+- Enhancing Python development and full-stack engineering skills.
+- Exploring emerging technologies and building impactful real-world projects.
 
 ---
 
