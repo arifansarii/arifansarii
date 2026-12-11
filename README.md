@@ -1,9 +1,8 @@
-
-<div align="center">
+ <div align="center">
 
 # ARIF ANSARI
 
-### AI & ML | Python | Computer Vision | Automation
+### AI & ML | Python | Computer Vision | AI Automation
 
 Building intelligent solutions through code.
 
@@ -18,9 +17,10 @@ Building intelligent solutions through code.
 I'm a Computer Science & Engineering student specializing in **Artificial Intelligence and Machine Learning**, with a strong interest in Python Development, Computer Vision, and AI-powered applications.
 
 - Developing real-world applications using Python and modern technologies.
-- Interested in Artificial Intelligence, Machine Learning, Computer Vision, and AI Automation.
-- Building full-stack applications using FastAPI, React, and MySQL.
-- Passionate about solving practical problems through intelligent technology.
+- Exploring Artificial Intelligence, Machine Learning, Computer Vision, and Automation.
+- Building intelligent applications using Python, FastAPI, React, and MySQL.
+- Passionate about solving practical problems through innovative technology.
+
 ---
 
 ## 🎓 Education
@@ -32,6 +32,7 @@ Lokmanya Tilak College of Engineering (LTCE), Navi Mumbai
 **B.E. Completion Year:** 2027
 
 ---
+
 ## ⚙️ Tech Stack
 
 **Languages**
@@ -57,24 +58,36 @@ Lokmanya Tilak College of Engineering (LTCE), Navi Mumbai
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
+---
+
 ## 🚀 Project Highlights
 
 ### 01. SignSense
+
 Real-time American Sign Language (ASL) to Text Translator using Deep Learning and Computer Vision.
 
 **Technologies:** Python, TensorFlow, OpenCV, MediaPipe
 
 ### 02. GestureX
-A webcam-based hand gesture recognition system that enables hands-free computer control.
+
+A webcam-based hand gesture recognition system that enables hands-free computer control, including mouse, media, and presentation controls.
 
 **Technologies:** Python, OpenCV, MediaPipe, FastAPI, React, MySQL
+
+### 03. DeskPilot
+
+An AI-powered Desktop Assistant that supports text and voice commands, command history, and desktop automation.
+
+**Technologies:** Python, Speech Recognition, AI Automation
+
+---
 
 ## 🎯 Current Focus
 
 - Deepening knowledge of Artificial Intelligence and Machine Learning.
-- Developing practical AI-powered and Computer Vision applications.
-- Enhancing Python development and full-stack engineering skills.
-- Exploring emerging technologies and building impactful real-world projects.
+- Building practical AI-powered and Computer Vision applications.
+- Exploring AI Automation and intelligent desktop applications.
+- Strengthening Python development and software engineering skills.
 
 ---
 
