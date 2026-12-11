@@ -64,7 +64,7 @@ Lokmanya Tilak College of Engineering (LTCE), Navi Mumbai
 
 ### 01. SignSense
 
-Real-time American Sign Language (ASL) to Text Translator using Deep Learning and Computer Vision.
+A real-time American Sign Language (ASL) to Text Translator using Deep Learning and Computer Vision.
 
 **Technologies:** Python, TensorFlow, OpenCV, MediaPipe
 
@@ -85,9 +85,9 @@ An AI-powered Desktop Assistant that supports text and voice commands, command h
 ## 🎯 Current Focus
 
 - Deepening knowledge of Artificial Intelligence and Machine Learning.
-- Building practical AI-powered and Computer Vision applications.
-- Exploring AI Automation and intelligent desktop applications.
-- Strengthening Python development and software engineering skills.
+- Developing practical AI-powered and Computer Vision applications.
+- Enhancing Python development and full-stack engineering skills.
+- Exploring emerging technologies and building impactful real-world projects.
 
 ---
 
