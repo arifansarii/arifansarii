@@ -76,9 +76,9 @@ A webcam-based hand gesture recognition system that enables hands-free computer 
 
 ### 03. DeskPilot
 
-An AI-powered Desktop Assistant that supports text and voice commands, command history, and desktop automation.
+A Python-based Desktop Assistant that supports text and voice commands for application management, file operations, system monitoring, and reminders.
 
-**Technologies:** Python, Speech Recognition, AI Automation
+**Technologies:** Python, Tkinter, SpeechRecognition, psutil
 
 ---
 
