@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # ARIF ANSARI
 
@@ -14,7 +14,7 @@ Building intelligent solutions through code.
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science & Engineering student specializing in **Artificial Intelligence and Machine Learning**, with a strong interest in Python Development, Computer Vision, and AI-powered applications.
+I'm pursuing **Computer Science & Engineering (AI & ML)**, with a strong interest in Python Development, Computer Vision, and AI-powered applications.
 
 - Developing real-world applications using Python and modern technologies.
 - Exploring Artificial Intelligence, Machine Learning, Computer Vision, and Automation.
@@ -64,21 +64,21 @@ Lokmanya Tilak College of Engineering (LTCE), Navi Mumbai
 
 ### 01. SignSense
 
-A real-time American Sign Language (ASL) to Text Translator using Deep Learning and Computer Vision.
+A real-time American Sign Language (ASL) to Text Translator that recognizes hand gestures and converts them into text using Deep Learning and Computer Vision.
 
 **Technologies:** Python, TensorFlow, OpenCV, MediaPipe
 
 ### 02. GestureX
 
-A webcam-based hand gesture recognition system that enables hands-free computer control, including mouse, media, and presentation controls.
+A webcam-based hand gesture recognition system that enables hands-free computer control, including mouse operations, media controls, presentation controls, and virtual keyboard interaction.
 
 **Technologies:** Python, OpenCV, MediaPipe, FastAPI, React, MySQL
 
 ### 03. DeskPilot
 
-A Python-based Desktop Assistant that supports text and voice commands for application management, file operations, system monitoring, and reminders.
+A Python-based Desktop Assistant that executes text and voice commands for application management, file operations, folder creation and deletion, system monitoring, and reminders.
 
-**Technologies:** Python, Tkinter, SpeechRecognition, psutil
+**Technologies:** Python, Tkinter, SpeechRecognition, psutil, send2trash
 
 ---
 
